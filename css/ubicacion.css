@@ -97,8 +97,13 @@ header, .header-container {
    ========================================= */
 #horario p {
   display: inline-block;
-  animation: scroll-left 12s linear infinite;
-  margin: 0;
+  background-color: #e6f4ee;
+  color: #0e4a39;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  animation: scroll-left 10s linear infinite;
 }
 
 @keyframes scroll-left {
@@ -112,4 +117,91 @@ header, .header-container {
 
 #footer {
   text-align: center;
+}
+
+/* === ESTILOS PROPIOS DE UBICACIÓN === */
+.ubicacion-split {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+
+.mapa-contenedor {
+  min-height: 380px;
+}
+
+.mapa-iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+  display: block;
+}
+
+.ubicacion-info {
+  background-color: #156850;
+  color: #ffffff;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.ubicacion-info h2 {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.icono {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.flecha {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.btn-sede {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #156850;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-sede:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.ubicacion-info p {
+  font-size: 0.98rem;
+  color: #e6f4ee;
+}
+
+@media (max-width: 768px) {
+  .cabecera-top {
+    flex-direction: column;
+  }
+
+  .ubicacion-split {
+    grid-template-columns: 1fr;
+  }
+
+  .mapa-iframe {
+    min-height: 300px;
+  }
 }

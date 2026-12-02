@@ -65,7 +65,6 @@ h1 {
   margin: 16px auto 28px;
   padding: 0;
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
   max-width: 700px;
@@ -257,8 +256,13 @@ h1 {
    ========================================= */
 #horario p {
   display: inline-block;
-  animation: scroll-left 12s linear infinite;
-  margin: 0;
+  background-color: #e6f4ee;
+  color: #0e4a39;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  animation: scroll-left 10s linear infinite;
 }
 
 @keyframes scroll-left {
