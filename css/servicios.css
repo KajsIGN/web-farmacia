@@ -53,44 +53,8 @@ header, .header-container {
 /* =========================================
    3. MENÚ DE NAVEGACIÓN 
    ========================================= */
-#menus ul {
-  list-style-type: none;
-  margin: 0 auto 50px;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  max-width: 700px;
-}
 
-.barra-arriba #menus ul {
-  margin: 0;
-  padding: 0;
-  max-width: none;
-  justify-content: flex-end;
-}
 
-#menus ul li a {
-  display: inline-block;
-  text-decoration: none;
-  background-color: #ffffff;
-  color: #1b7a5e;
-  padding: 10px 20px;
-  border-radius: 999px;
-  border: 2px solid #1b7a5e;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
-}
-
-#menus ul li a:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 0px rgba(31, 196, 72, 0.35);
-}
-
-#menus ul li a:active {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0px rgba(31, 196, 72, 0.35);
-}
 
 /* =========================================
    4. HORARIO Y FOOTER

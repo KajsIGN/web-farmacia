@@ -1,0 +1,112 @@
+.menu-toggle,
+.cerrarham,
+.hamburgesa {
+  display: none;
+}
+
+#menu {
+  display: block;
+}
+
+#menu ul {
+  list-style-type: none;
+  margin: 16px auto 28px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  max-width: 700px;
+}
+
+#menu ul li a {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #1b7a5e;
+  padding: 8px 14px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+#menu ul li a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0px rgba(11, 25, 44, 0.35);
+}
+
+#menu ul li a:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0px rgba(11, 25, 44, 0.35);
+}
+
+@media (max-width: 768px) {
+  .hamburgesa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #1b7a5e;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1b7a5e;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+
+  #menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 240px;
+    background-color: #ffffff;
+    border-left: 1px solid #1b7a5e;
+    box-shadow: -8px 0 20px rgba(0, 0, 0, 0.12);
+    padding: 20px 14px;
+    overflow-y: auto;
+    z-index: 1000;
+  }
+
+  /* Selector corregido porque #menu está dentro de .barra-arriba */
+  #menu-toggle:checked ~ .barra-arriba #menu {
+    display: block;
+  }
+
+  #menu ul {
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+    max-width: none;
+  }
+
+  #menu ul li a {
+    display: block;
+    padding: 10px 14px;
+  }
+
+  .cerrarham {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-left: auto;
+    margin-bottom: 12px;
+    border: 1px solid #1b7a5e;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1b7a5e;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .cerrarham:hover {
+    background-color: #f0f9f6;
+  }
+}
