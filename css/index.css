@@ -72,17 +72,18 @@ h1 {
 
 #menu ul li a {
   text-decoration: none;
-  background-color: #ffffff;
   color: #1b7a5e;
+  font-weight: 500;
   padding: 8px 14px;
-  border-radius: 6px;
-  display: inline-block;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
+
 
 #menu ul li a:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 0px rgba(11, 25, 44, 0.35);
+  background-color: #1b7a5e;
+  color: #ffffff;
 }
 
 #menu ul li a:active {

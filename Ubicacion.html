@@ -11,34 +11,27 @@
 <input type="checkbox" id="menu-toggle" class="menu-toggle">
 
       <header class="barra-arriba">
-           <div align="left">
-                <table border="0" cellpadding="5" cellspacing="0">
-                    <tr>
-                        <td align="left" valign="top">       
-          <a href="index.html">
-                <img src="images/Logo Pagina.png" alt="Logo de la Farmacia La Nueva Roma C.A" style="width: 110px;height: 100px;">
-            </a> 
-            <div style="text-align: center;margin-bottom: 16px;">
-            <p id="slogan" class="slogan slogan-grande">Salud y Bienestar a tu Alcance</p>
-            </div>
+           <div class="header-top">
+    <a href="index.html" class="marca">
+      <img src="images/Logo Pagina.png" alt="Logo de la Farmacia La Nueva Roma C.A" class="logo-img">
+      <div class="marca-texto">
+        <span class="slogan">Salud y Bienestar a tu Alcance</span>
+      </div>
+    </a>
 
-      <td align="right" valign="middle">
-                            <label for="menu-toggle" class="hamburgesa">&#9776;</label> </td>
-                    </tr>
-                </table>
-            </div>
-        
+    <label for="menu-toggle" class="hamburguesa" aria-label="Abrir menú">&#9776;</label>
+  </div>
 
-        <div id="menu" class="menu">
-            <label for="menu-toggle" class="cerrarham" aria-label="Cerrarham">&times;</label>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="Servicios.html">Servicios</a></li>
-                <li><a href="Ubicacion.html">Ubicación</a></li>
-                <li><a href="Contacto.html">Contacto y Soporte</a></li>
-            </ul>
-        </div>
-        </header>
+  <nav id="menu" class="menu" aria-label="Navegación principal">
+    <label for="menu-toggle" class="cerrarham" aria-label="Cerrar menú">&times;</label>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Servicios.html">Servicios</a></li>
+      <li><a href="Ubicacion.html" class="activo">Ubicación</a></li>
+      <li><a href="Contacto.html">Contacto y Soporte</a></li>
+    </ul>
+  </nav>
+</header>
 
 <center><h2>Ubicación de la Farmacia La Nueva Roma C.A.</h2></center> <hr>
 <center> <h3 style="color:rgb(29, 28, 28);">Nos encontramos ubicados en la Carrera 19, esquina calle 26. ¡Te esperamos!</h3> </center><hr>
