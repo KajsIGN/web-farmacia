@@ -51,7 +51,7 @@ header, .header-container {
 }
 
 /* =========================================
-   3. MENÚ DE NAVEGACIÓN (#menus)
+   3. MENÚ DE NAVEGACIÓN 
    ========================================= */
 #menus ul {
   list-style-type: none;
@@ -93,7 +93,7 @@ header, .header-container {
 }
 
 /* =========================================
-   4. HORARIO Y PIE DE PÁGINA
+   4. HORARIO Y FOOTER
    ========================================= */
 #horario p {
   display: inline-block;
@@ -111,5 +111,5 @@ header, .header-container {
 }
 
 #footer {
-  justify-content: center;
+  text-align: center;
 }

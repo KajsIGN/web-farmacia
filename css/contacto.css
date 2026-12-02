@@ -51,7 +51,7 @@ header, .header-container {
 }
 
 /* =========================================
-   3. MENÚ DE NAVEGACIÓN (#menus)
+   3. MENÚ DE NAVEGACIÓN
    ========================================= */
 #menus ul {
   list-style-type: none;
@@ -141,7 +141,7 @@ header, .header-container {
 }
 
 /* =========================================
-   5. FORMULARIO DE SOPORTE Y REPORTE
+   5. FORMULARIO DE SOPORTE
    ========================================= */
 .contenedor-reporte {
   max-width: 450px;
@@ -219,7 +219,7 @@ header, .header-container {
 }
 
 /* =========================================
-   6. HORARIO Y PIE DE PÁGINA
+   6. HORARIO Y FOOTER
    ========================================= */
 #horario p {
   display: inline-block;
@@ -237,5 +237,5 @@ header, .header-container {
 }
 
 #footer {
-  justify-content: center;
+  text-align: center;
 }
