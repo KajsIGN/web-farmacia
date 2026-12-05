@@ -5,278 +5,110 @@
   box-sizing: border-box;
 }
 
+:root {
+  --verde-principal: #1b7a5e;
+  --verde-oscuro: #135c47;
+  --verde-suave: #eef7f4;
+  --texto-oscuro: #1e293b;
+  --texto-gris: #475569;
+  --borde-suave: #dbece6;
+}
+
 body {
-  background-color: #ffffff;
-  background-repeat: no-repeat;
-  min-height: 100vh;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
-  color: #1b7a5e;
-  margin: 0;
-  padding: 0 16px 40px;
+  background: #ffffff;
+  color: var(--texto-oscuro);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
 }
 
 /* =========================================
-   2. HEADER Y TIPOGRAFÍA PRINCIPAL
+   2. QUIÉNES SOMOS Y BOTÓN WHATSAPP
    ========================================= */
-header, .header-container {
-  background-color: #ffffff;
-  border-bottom: 3px solid #1b7a5e;
+.quienes-somos-grid {
+  max-width: 1080px;
+  margin: 28px auto;
+  padding: 28px;
+  background: linear-gradient(135deg, #f4fbf8 0%, #ffffff 100%);
+  border: 1px solid var(--borde-suave);
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 28px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(27, 122, 94, 0.06);
+  animation: aparecerTarjeta 0.7s ease-out forwards;
 }
 
-table {
-  width: 100%;
-  max-width: 900px;
-  margin: 0 auto;
+.quienes-texto h2 {
+  text-align: left;
+  font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+  color: var(--verde-oscuro);
+  margin: 0 0 12px;
 }
 
-h1 {
-  color: #1b7a5e;
-  font-size: clamp(1.4rem, 3vw, 2.2rem);
-  margin: 0;
-}
-
-#slogan, .slogan {
-  color: #ffffff;
-  background-color: #4c9781;
-  display: inline-block;
+.quienes-texto p {
+  text-align: left;
+  color: var(--texto-gris);
   font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  padding: 6px 18px;
-  border-radius: 999px;
-  margin: 6px 0 0;
+  line-height: 1.65;
+  margin: 0 0 20px;
 }
 
-/* =========================================
-   3. MENÚ DE NAVEGACIÓN
-   ========================================= */
-.menu-toggle,
-.cerrarham,
-.hamburgesa {
-  display: none;
-}
-
-#menu {
-  display: block;
-}
-
-#menu ul {
-  list-style-type: none;
-  margin: 16px auto 28px;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  max-width: 700px;
-}
-
-#menu ul li a {
-  text-decoration: none;
-  color: #1b7a5e;
-  font-weight: 500;
-  padding: 8px 14px;
-  border-radius: 8px;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-
-#menu ul li a:hover {
-  transform: translateY(-2px);
-  background-color: #1b7a5e;
-  color: #ffffff;
-}
-
-#menu ul li a:active {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0px rgba(11, 25, 44, 0.35);
-}
-
-@media (max-width: 768px) {
-  .hamburgesa {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 4px;
-    width: 40px;
-    height: 40px;
-    border: 1px solid #1b7a5e;
-    border-radius: 8px;
-    background-color: #ffffff;
-    color: #1b7a5e;
-    font-size: 1.2rem;
-    cursor: pointer;
-  }
-
-  #menu {
-    display: none;
-    position: fixed;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    width: 240px;
-    background-color: #ffffff;
-    border-left: 1px solid #1b7a5e;
-    box-shadow: -8px 0 20px rgba(0, 0, 0, 0.12);
-    padding: 20px 14px;
-    overflow-y: auto;
-    z-index: 1000;
-  }
-
-  #menu-toggle:checked ~ #menu {
-    display: block;
-  }
-
-  #menu ul {
-    margin: 0;
-    padding: 0;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 8px;
-    max-width: none;
-  }
-
-  #menu ul li a {
-    display: block;
-    padding: 10px 14px;
-  }
-
-  .cerrarham {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin-left: auto;
-    margin-bottom: 12px;
-    border: 1px solid #1b7a5e;
-    border-radius: 8px;
-    background-color: #ffffff;
-    color: #1b7a5e;
-    font-size: 1.5rem;
-    line-height: 1;
-    cursor: pointer;
-  }
-
-  .cerrarham:hover {
-    background-color: #f0f9f6;
-  }
-}
-
-/* =========================================
-   4. BOTÓN WHATSAPP
-   ========================================= */
 .contenedor-social {
-  text-align: center;
-  margin: 15px auto;
+  text-align: left;
+  margin: 12px 0 0;
 }
 
-.btn-social {
+.btn-social,
+.btn-whatsapp {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  background-color: #16a34a;
   color: #ffffff;
-  padding: 14px 28px;
-  border-radius: 30px;
+  padding: 12px 22px;
+  border-radius: 12px;
   text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  font-weight: 600;
+  font-size: 0.98rem;
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.22);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.btn-social:hover {
-  transform: scale(1.05);
+.btn-social:hover,
+.btn-whatsapp:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(22, 163, 74, 0.28);
 }
 
 .icono-social {
-  width: 36px;
-  height: 36px;
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
-
-.btn-whatsapp {
-  background-color: #25D366;
-}
-
-.btn-whatsapp:hover {
-  background-color: #1ebe5d;
-}
-
-/* =========================================
-   5. SECCIONES INDEX
-   ========================================= */
-
-
-
-
-.quienes-somos-texto {
-  margin: 0;
-  text-align: center;
-  line-height: 1.7;
-  color: #164e3e;
-  font-size: clamp(1rem, 2vw, 1.25rem);
-}
-
-.contenedor-productos {
-  animation: aparecerTarjeta 0.8s ease-out forwards;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.contenedor-productos:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 34px rgba(27, 122, 94, 0.3);
-}
-
-
-.quienes-somos .fachada-card {
-   animation: aparecerTarjeta 0.8s ease-out forwards;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.quienes-somos .fachada-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 30px rgba(27, 122, 94, 0.16);
-}
-
-@keyframes aparecerTarjeta {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.quienes-somos-grid {
-  max-width: 1050px;
-  margin: 28px auto;
-  padding: 0 20px;
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 24px;
-  align-items: center;
-}
-
-
 
 .fachada-card {
   margin: 0;
   background-color: #ffffff;
   border: 1px solid #d7ece5;
-  border-radius: 14px;
+  border-radius: 16px;
   padding: 10px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
   text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fachada-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(27, 122, 94, 0.14);
 }
 
 .fachada-card img {
   width: 100%;
   height: 240px;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 12px;
   display: block;
   filter: contrast(1.06) saturate(1.08);
 }
@@ -288,39 +120,27 @@ h1 {
   font-weight: 500;
 }
 
-@media (max-width: 768px) {
-  .quienes-somos-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .fachada-card img {
-    height: 210px;
-  }
-}
-
 /* =========================================
-   5.1 Cashea
+   3. AVISO CASHEA
    ========================================= */
-
-   .aviso-novedad {
+.aviso-novedad {
   max-width: 720px;
-  margin: 18px auto;
-  padding: 10px 14px;
+  margin: 20px auto;
+  padding: 12px 16px;
   display: flex;
   align-items: center;
   gap: 14px;
   background-color: #f4fbf8;
   border: 1px solid #cce7de;
-  border-left: 4px solid #1b7a5e;
-  border-radius: 12px;
+  border-radius: 14px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
 }
 
 .aviso-novedad-img {
-  width: 64px;
-  height: 64px;
+  width: 60px;
+  height: 60px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   display: block;
 }
@@ -329,6 +149,7 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 3px;
+  text-align: left;
 }
 
 .aviso-badge {
@@ -345,9 +166,117 @@ h1 {
 
 .aviso-novedad-texto p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: #1f2937;
   line-height: 1.35;
+}
+
+/* =========================================
+   4. PRODUCTOS DEL MES
+   ========================================= */
+.productos-seccion {
+  max-width: 1080px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.titulo-seccion {
+  text-align: center;
+  color: var(--verde-oscuro);
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  margin: 0 0 6px;
+}
+
+.subtitulo-seccion {
+  text-align: center;
+  color: var(--texto-gris);
+  font-size: 0.95rem;
+  margin: 0 0 24px;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.producto-card {
+  background-color: #ffffff;
+  border: 1px solid var(--borde-suave);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  display: flex;
+  flex-direction: column;
+  animation: aparecerTarjeta 0.7s ease-out forwards;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(27, 122, 94, 0.12);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.producto-info {
+  padding: 16px;
+  text-align: left;
+}
+
+.producto-info span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--verde-principal);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.producto-info h3 {
+  margin: 4px 0 6px;
+  font-size: 1.05rem;
+  color: var(--texto-oscuro);
+}
+
+.producto-info p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--texto-gris);
+}
+
+/* =========================================
+   5. ANIMACIONES Y RESPONSIVE
+   ========================================= */
+@keyframes aparecerTarjeta {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .quienes-somos-grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    margin: 16px;
+  }
+
+  .fachada-card img {
+    height: 210px;
+  }
+
+  .productos-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 600px) {
@@ -366,7 +295,6 @@ h1 {
     font-size: 0.84rem;
   }
 }
-
 
 /* =========================================
    6. HORARIO Y FOOTER
