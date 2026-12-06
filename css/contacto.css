@@ -79,7 +79,7 @@
 }
 
 .tarjeta p {
-  color: #475569;
+  color: #ffffff;
   font-size: 0.93rem;
   line-height: 1.5;
   margin: 0 0 20px;
@@ -144,6 +144,9 @@
   color: #ffffff;
   margin: 10px 0 6px;
 }
+
+
+
 
 .tarjeta-verde fieldset label:first-of-type {
   margin-top: 4px;
