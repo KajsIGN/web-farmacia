@@ -5,16 +5,6 @@
   box-sizing: border-box;
 }
 
-body {
-  background-color: #ffffff;
-  background-repeat: no-repeat;
-  min-height: 100vh;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
-  color: #1b7a5e;
-  margin: 0;
-  padding: 0 16px 40px;
-}
-
 /* =========================================
    2. CABECERA FLEXBOX Y ESLOGAN
    ========================================= */
@@ -80,10 +70,30 @@ header, .header-container {
 }
 
 /* === ESTILOS PROPIOS DE UBICACIÓN === */
+.contenedor-ubicacion {
+  margin: 0 auto;
+  padding: 28px 0 0;
+  width: 100%;
+}
+
+.titulo-seccion {
+  text-align: center;
+  color: #135c47;
+  font-size: 1.8rem;
+  margin: 0 0 6px;
+}
+
+.subtitulo-seccion {
+  text-align: center;
+  color: #5b6b66;
+  font-size: 0.98rem;
+  margin: 0 0 28px;
+}
+
 .ubicacion-split {
   display: grid;
   grid-template-columns: 1.5fr 1fr;
-  padding: 0;
+  box-shadow: 0 10px 25px rgba(27, 122, 94, 0.12);
   overflow: hidden;
 }
 
@@ -107,13 +117,14 @@ header, .header-container {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 18px;
+  gap: 16px;
 }
 
 .ubicacion-info h2 {
-  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
   line-height: 1.2;
   color: #ffffff;
+  margin: 0 0 4px;
 }
 
 .icono {
@@ -123,22 +134,18 @@ header, .header-container {
   flex-shrink: 0;
 }
 
-.flecha {
-  font-size: 1.1rem;
-  line-height: 1;
-}
-
 .btn-sede {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  background-color: #ffffff;
-  color: #156850;
+  width: 100%;
+  max-width: 290px;
   text-decoration: none;
   font-weight: 700;
   font-size: 0.95rem;
-  padding: 10px 20px;
-  border-radius: 6px;
+  padding: 11px 20px;
+  border-radius: 8px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -147,21 +154,26 @@ header, .header-container {
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
 }
 
-.ubicacion-info p {
-  font-size: 0.98rem;
-  color: #e6f4ee;
+.btn-maps {
+  background-color: #ffffff;
+  color: #156850;
+}
+
+.btn-whatsapp {
+  background-color: #16a34a;
+  color: #ffffff;
 }
 
 @media (max-width: 768px) {
-  .cabecera-top {
-    flex-direction: column;
-  }
-
   .ubicacion-split {
     grid-template-columns: 1fr;
   }
 
   .mapa-iframe {
     min-height: 300px;
+  }
+
+  .titulo-seccion {
+    font-size: 1.5rem;
   }
 }

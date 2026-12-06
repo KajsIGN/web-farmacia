@@ -1,211 +1,280 @@
-/* =========================================
-   1. ESTILOS BASE Y MODELO DE CAJA
-   ========================================= */
-* {
-  box-sizing: border-box;
-}
-
-
-body {
-  background-color: #ffffff;
-  background-repeat: no-repeat;
-  min-height: 100vh;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif;
-  color: #1b7a5e;
-  margin: 0;
-  padding: 0 16px 40px;
-}
-
-/* =========================================
-   2. CABECERA FLEXBOX Y ESLOGAN
-   ========================================= */
-header, .header-container {
-  background-color: #ffffff;
-  border-bottom: 3px solid #1b7a5e;
-}
-
 .barra-arriba {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
-  max-width: 1100px;
-  margin: 12px auto 28px;
 }
 
-#slogan, .slogan {
-  color: #ffffff;
-  background-color: #4c9781;
-  display: inline-block;
-  font-size: 1rem;
-  font-weight: 600;
+.slogan {
   letter-spacing: 0.4px;
-  padding: 6px 18px;
-  border-radius: 999px;
   margin: 6px 0 0;
 }
 
-#slogan.slogan-grande {
-  font-size: 1.25rem;
-  padding: 10px 26px;
+.contenedor-contacto {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 20px 20px;
 }
 
-/* =========================================
-   3. MENÚ DE NAVEGACIÓN
-   ========================================= */
-
-
-/* =========================================
-   4. BOTONES DE REDES SOCIALES
-   ========================================= */
-.contenedor-social {
+.encabezado {
   text-align: center;
-  margin: 15px auto;
+  max-width: 680px;
+  margin: 0 auto 32px;
 }
 
-.btn-social {
+.badge {
+  display: inline-block;
+  background-color: #eaf6f2;
+  color: #1b7a5e;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.encabezado h1 {
+  color: #135c47;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin: 0 0 8px;
+}
+
+.encabezado p {
+  color: #475569;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.columna-canales,
+.lista-redes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.columna-canales {
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #dbece6;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 10px 28px rgba(27, 122, 94, 0.07);
+  animation: aparecer 0.65s ease-out forwards;
+}
+
+.tarjeta h2 {
+  color: #135c47;
+  font-size: 1.35rem;
+  margin: 0 0 8px;
+}
+
+.tarjeta p {
+  color: #475569;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.tarjeta-datos {
+  background: linear-gradient(135deg, #f4fbf8 0%, #ffffff 100%);
+  border-left: 4px solid #1b7a5e;
+}
+
+.tarjeta-datos h3 {
+  color: #135c47;
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.lista-datos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.tarjeta-verde {
+  background-color: #1b7a5e;
+  border-color: #135c47;
+  color: #ffffff;
+}
+
+.tarjeta-verde h2 {
+  color: #ffffff;
+}
+
+.tarjeta-verde > p {
+  color: #e6f4ee;
+}
+
+.tarjeta-verde fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  margin: 0 0 16px;
+  padding: 16px 18px;
+}
+
+.tarjeta-verde legend {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #ffffff;
+  padding: 0 8px;
+}
+
+.tarjeta-verde label,
+.label-grupo {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #ffffff;
+  margin: 10px 0 6px;
+}
+
+.tarjeta-verde fieldset label:first-of-type {
+  margin-top: 4px;
+}
+
+.grupo-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.tarjeta-verde .en-linea {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  color: #ffffff;
-  padding: 14px 28px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.btn-social:hover {
-  transform: scale(1.05);
-}
-
-.icono-social {
-  width: 36px;
-  height: 36px;
-  object-fit: contain;
-}
-
-.btn-tiktok {
-  background-color: #000000;
-}
-
-.btn-tiktok:hover {
-  background-color: #222222;
-}
-
-.btn-instagram {
-  background-color: #E1306C;
-}
-
-.btn-instagram:hover {
-  background-color: #c1255a;
-}
-
-/* =========================================
-   5. FORMULARIO DE SOPORTE
-   ========================================= */
-.contenedor-reporte {
-  max-width: 450px;
-  margin: 40px auto;
-  background: #ffffff;
-  color: #111111;
-  padding: 25px;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.contenedor-reporte h2 {
-  text-align: center;
-  margin-top: 0;
-  color: #111111;
-}
-
-.contenedor-reporte fieldset {
-  border: 1px solid #cccccc;
-  border-radius: 5px;
-  margin-bottom: 15px;
-  padding: 15px;
-}
-
-.contenedor-reporte legend,
-.contenedor-reporte label,
-.contenedor-reporte p {
-  color: #111111;
-}
-
-.contenedor-reporte legend {
-  font-weight: bold;
-  padding: 0 5px;
-}
-
-.contenedor-reporte label {
-  display: block;
-  margin-top: 10px;
-}
-
-.contenedor-reporte .en-linea {
-  display: inline-block;
-  margin-right: 15px;
-  margin-top: 5px;
-}
-
-.contenedor-reporte input[type="text"],
-.contenedor-reporte select,
-.contenedor-reporte textarea {
-  width: 100%;
-  padding: 8px;
-  margin-top: 5px;
-  border: 1px solid #cccccc;
-  border-radius: 4px;
-  color: #111111;
-}
-
-.contenedor-reporte .botones-reporte {
-  display: flex;
-  gap: 10px;
-}
-
-.contenedor-reporte button {
-  flex: 1;
-  padding: 10px;
-  border: none;
-  border-radius: 4px;
-  color: #ffffff;
-  background-color: #111111;
+  gap: 6px;
+  font-weight: 500;
+  margin: 0;
   cursor: pointer;
 }
 
-.contenedor-reporte button[type="reset"] {
-  background-color: #666666;
+.tarjeta-verde input[type="checkbox"] {
+  accent-color: #135c47;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
 }
 
-/* =========================================
-   6. HORARIO Y FOOTER
-   ========================================= */
-#horario p {
-  display: inline-block;
-  background-color: #e6f4ee;
-  color: #0e4a39;
-  padding: 8px 20px;
-  border-radius: 999px;
-  font-size: 0.9rem;
-  margin-bottom: 10px;
-  animation: scroll-left 10s linear infinite;
+.tarjeta-verde input[type="text"],
+.tarjeta-verde select,
+.tarjeta-verde textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 0.94rem;
 }
 
+.tarjeta-verde input[type="text"]:focus,
+.tarjeta-verde select:focus,
+.tarjeta-verde textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
 
-@keyframes scroll-left {
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  text-decoration: none;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.94;
+}
+
+.icono {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.btn-tiktok {
+  background-color: #111111;
+}
+
+.btn-instagram {
+  background-color: #e1306c;
+}
+
+.btn-whatsapp {
+  background-color: #16a34a;
+}
+
+.botones-reporte {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.botones-reporte .btn {
+  flex: 1;
+}
+
+.btn-enviar {
+  background-color: #0e4a39;
+  color: #ffffff;
+}
+
+.btn-limpiar {
+  background-color: #ffffff;
+  color: #1b7a5e;
+}
+
+@keyframes aparecer {
   0% {
-    transform: translateX(100%);
+    opacity: 0;
+    transform: translateY(16px);
   }
   100% {
-    transform: translateX(-100%);
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-#footer {
-  text-align: center;
+@media (max-width: 768px) {
+  .contenedor-contacto {
+    padding: 22px 16px 12px;
+  }
+
+  .contacto-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .tarjeta {
+    padding: 20px;
+  }
 }

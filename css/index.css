@@ -124,23 +124,26 @@ body {
    3. AVISO CASHEA
    ========================================= */
 .aviso-novedad {
-  max-width: 720px;
-  margin: 20px auto;
-  padding: 12px 16px;
+  max-width: 1080px;
+  margin: 24px auto;
+  padding: 18px 24px;
   display: flex;
   align-items: center;
-  gap: 14px;
-  background-color: #f4fbf8;
-  border: 1px solid #cce7de;
-  border-radius: 14px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  gap: 20px;
+  background: linear-gradient(135deg, #f4fbf8 0%, #ffffff 100%);
+  border: 1px solid var(--borde-suave);
+  border-left: 5px solid var(--verde-principal);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(27, 122, 94, 0.07);
 }
 
 .aviso-novedad-img {
-  width: 60px;
-  height: 60px;
-  object-fit: cover;
-  border-radius: 10px;
+  width: 96px;
+  height: 76px;
+  object-fit: contain;
+  background-color: #f1f72b;
+  padding: 6px;
+  border-radius: 12px;
   flex-shrink: 0;
   display: block;
 }
@@ -148,27 +151,33 @@ body {
 .aviso-novedad-texto {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
   text-align: left;
 }
 
 .aviso-badge {
   align-self: flex-start;
-  font-size: 0.72rem;
+  font-size: 0.88rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: #ffffff;
-  background-color: #1b7a5e;
-  padding: 2px 8px;
+  background-color: var(--verde-principal);
+  padding: 4px 14px;
   border-radius: 999px;
+}
+
+.aviso-novedad-texto h3 {
+  margin: 2px 0 0;
+  font-size: 1.2rem;
+  color: var(--verde-oscuro);
 }
 
 .aviso-novedad-texto p {
   margin: 0;
-  font-size: 0.92rem;
-  color: #1f2937;
-  line-height: 1.35;
+  font-size: 0.94rem;
+  color: var(--texto-gris);
+  line-height: 1.4;
 }
 
 /* =========================================
@@ -274,16 +283,21 @@ body {
     height: 210px;
   }
 
+  .aviso-novedad {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 16px;
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .aviso-novedad-img {
+    width: 84px;
+    height: 66px;
+  }
+
   .productos-grid {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 600px) {
-  .aviso-novedad {
-    margin: 14px 16px;
-    padding: 10px 12px;
-    gap: 10px;
   }
 
   .aviso-novedad-img {

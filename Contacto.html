@@ -1,101 +1,203 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <title> Farmacia La Nueva Roma C.A </title>
-        <meta charset="UTF-8">
-        <link rel="icon" type="image/jpg" href="images/favicon.jpg">
-        <link rel="stylesheet" href="css/contacto.css">
-        <link rel="stylesheet" href="css/global.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia La Nueva Roma C.A</title>
+    <link rel="icon" type="image/jpg" href="images/favicon.jpg">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/global.css">
+</head>
 <body>
-<input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
 
-  <header class="barra-arriba">
- <div class="header-top">
-    <a href="index.html" class="marca">
-      <img src="images/Logo Pagina.png" alt="Logo de la Farmacia La Nueva Roma C.A" class="logo-img">
-      <div class="marca-texto">
-        <span class="slogan">Salud y Bienestar a tu Alcance</span>
-      </div>
-    </a>
+    <header class="barra-arriba">
+        <div class="header-top">
+            <a href="index.html" class="marca">
+                <img src="images/Logo Pagina.png" alt="Logo de la Farmacia La Nueva Roma C.A" class="logo-img">
+                <div class="marca-texto">
+                    <span class="slogan">Salud y Bienestar a tu Alcance</span>
+                </div>
+            </a>
 
-    <label for="menu-toggle" class="hamburgesa" aria-label="Abrir menú">&#9776;</label>
-  </div>
+            <label for="menu-toggle" class="hamburgesa" aria-label="Abrir menú">&#9776;</label>
+        </div>
 
-  <nav id="menu" class="menu" aria-label="Navegación principal">
-    <label for="menu-toggle" class="cerrarham" aria-label="Cerrar menú">&times;</label>
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="Servicios.html">Servicios</a></li>
-      <li><a href="Ubicacion.html">Ubicación</a></li>
-      <li><a href="Contacto.html" class="activo">Contacto y Soporte</a></li>
-    </ul>
-  </nav>
-</header>
-        
-   <CENTER> <H2> CONTACTO Y SOPORTE </H2> </CENTER>  
-   
-   
-  <div class="contenedor-social">
-  <a href="https://www.tiktok.com/@farmacialanuevaroma?_r=1&_t=ZS-9BjkRcAohUL" target="_blank" class="btn-social btn-tiktok">
-    <img src="images/tiktok.png" alt="TikTok" class="icono-social">
-    Síguenos en TikTok
-  </a>
-</div>
+        <nav id="menu" class="menu" aria-label="Navegación principal">
+            <label for="menu-toggle" class="cerrarham" aria-label="Cerrar menú">&times;</label>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Servicios.html">Servicios</a></li>
+                <li><a href="Ubicacion.html">Ubicación</a></li>
+                <li><a href="Contacto.html" class="activo">Contacto y Soporte</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<div class="contenedor-social">
-  <a href="https://www.instagram.com/farmacialanuevaroma" target="_blank" class="btn-social btn-instagram">
-    <img src="images/instagram.png" alt="Instagram" class="icono-social">
-    Síguenos en Instagram
-  </a>
-</div>
+    <main class="contenedor-contacto">
+        <section class="encabezado">
+            <h1>Contacto y Soporte</h1>
+            <p>Comunícate con nosotros a través de nuestras redes oficiales o envíanos un reporte técnico si detectas algún fallo en el sitio.</p>
+        </section>
 
-<div class="contenedor-reporte">
-  <h2>Soporte y Reporte de Errores</h2>
+        <section class="contacto-grid">
+            <div class="columna-canales">
+                <article class="tarjeta">
+                    <h2>Nuestras Redes Oficiales</h2>
+                    <p>Síguenos para enterarte de promociones, disponibilidad de medicamentos y novedades en tienda.</p>
 
-<form action="mailto:soporte@farmacialanuevaroma.com?subject=Reporte%20de%20Error" method="POST" enctype="text/plain">
-    <fieldset>
-      <legend>Datos del Usuario</legend>
-      <label for="nombre">Nombre:</label>
-      <input type="text" id="nombre" name="nombre" required>
-    </fieldset>
-    <fieldset>
-      <legend>Detalles del Error</legend>
+                    <div class="lista-redes">
+                        <a href="https://www.tiktok.com/@farmacialanuevaroma?_r=1&_t=ZS-9BjkRcAohUL" target="_blank" rel="noopener noreferrer" class="btn btn-tiktok">
+                            <img src="images/tiktok.png" alt="TikTok" class="icono">
+                            <span>Síguenos en TikTok</span>
+                        </a>
 
-      <label for="seccion">Sección afectada:</label>
-      <select id="seccion" name="seccion">
-<option value="inicio">Inicio</option>
-<option value="ubicacion">Ubicación</option>
-<option value="servicios">Servicios</option>
-<option value="contacto">Contacto y Soporte</option>
-<option value="imagenes">Imágenes</option>
-</select>
-      <p>Dispositivo:</p>
-      <label class="en-linea"><input type="checkbox" name="dispositivo" value="movil">Teléfono</label>
-      <label class="en-linea"><input type="checkbox" name="dispositivo" value="pc">Computadora</label>
+                        <a href="https://www.instagram.com/farmacialanuevaroma" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+                            <img src="images/instagram.png" alt="Instagram" class="icono">
+                            <span>Síguenos en Instagram</span>
+                        </a>
 
-      <label for="descripcion">Descripción del error:</label>
-      <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
-    </fieldset>
-    <div class="botones-reporte">
-      <button type="submit">Enviar</button>
-      <button type="reset">Limpiar</button>
-    </div>
-  </form>
-</div>
+                        <a href="https://wa.me/584127189834?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                            <img src="images/whatsapp.png" alt="WhatsApp" class="icono">
+                            <span>Escríbenos por WhatsApp</span>
+                        </a>
+                    </div>
+                </article>
 
-    <!--HORARIO-->
-    
+                <article class="tarjeta tarjeta-datos">
+                    <h3>Información Directa</h3>
+                    <ul class="lista-datos">
+                        <li><strong>Teléfono:</strong> +58 412-7189834</li>
+                        <li><strong>Correo:</strong> soporte@farmacialanuevaroma.com</li>
+                        <li><strong>Dirección:</strong> Carrera 19, esquina calle 26, Barquisimeto</li>
+                        <li><strong>Horario:</strong> Lunes a Sábado de 7:00 AM a 7:00 PM</li>
+                    </ul>
+                </article>
+            </div>
 
-<div id="horario" class="horario">
-<p>HORARIO DE ATENCIÓN: LUNES A SABADO DE 7:00 AM A 7:00 PM</p>
-</div>
-    
+            <div class="tarjeta tarjeta-verde">
+                <h2>Soporte y Reporte de Errores</h2>
+                <p>Completa los datos para ayudarnos a mejorar la experiencia de la página web.</p>
 
-    <!--PIE-->
-<div id="footer" class="footer">
-    <p>&copy; Farmacia La Nueva Roma C.A. - Todos los derechos reservados.</p>
-    </div>
-</div>
-    </body>
+                <form action="mailto:soporte@farmacialanuevaroma.com?subject=Reporte%20de%20Error" method="POST" enctype="text/plain">
+                    <fieldset>
+                        <legend>Datos del Usuario</legend>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Detalles del Error</legend>
+
+                        <label for="seccion">Sección afectada:</label>
+                        <select id="seccion" name="seccion">
+                            <option value="inicio">Inicio</option>
+                            <option value="ubicacion">Ubicación</option>
+                            <option value="servicios">Servicios</option>
+                            <option value="contacto">Contacto y Soporte</option>
+                            <option value="imagenes">Imágenes</option>
+                        </select>
+
+                        <p class="label-grupo">Dispositivo:</p>
+                        <div class="grupo-checks">
+                            <label class="en-linea"><input type="checkbox" name="dispositivo" value="movil"> Teléfono</label>
+                            <label class="en-linea"><input type="checkbox" name="dispositivo" value="pc"> Computadora</label>
+                        </div>
+
+                        <label for="descripcion">Descripción del error:</label>
+                        <textarea id="descripcion" name="descripcion" rows="4" placeholder="Explica brevemente qué ocurrió..." required></textarea>
+                    </fieldset>
+
+                    <div class="botones-reporte">
+                        <button type="submit" class="btn btn-enviar">Enviar</button>
+                        <button type="reset" class="btn btn-limpiar">Limpiar</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="footer-contenedor">
+            <div class="footer-top">
+                <div class="footer-top-marca">
+                    <a href="index.html" class="footer-logo-caja">
+                        <img src="images/Logo Pagina.png" alt="Farmacia La Nueva Roma C.A.">
+                    </a>
+                    <span>Tu farmacia de confianza • Salud y Bienestar a tu Alcance</span>
+                </div>
+                <a href="Ubicacion.html" class="footer-link-sede">Encuentra nuestra sede &rarr;</a>
+            </div>
+
+            <div class="footer-columnas">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo-caja">
+                        <img src="images/Logo Pagina.png" alt="Logo Farmacia La Nueva Roma C.A.">
+                    </a>
+                    <p class="footer-desc">
+                        Comprometidos con tu salud y bienestar. Brindamos medicamentos, vitaminas e insumos médicos con asesoría farmacéutica profesional.
+                    </p>
+                    <ul class="footer-contacto-lista">
+                        <li>
+                            <a href="https://wa.me/584127189834?text=Hola,%20quisiera%20solicitar%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener noreferrer">
+                                <strong>WhatsApp: +58 412-7189834</strong>
+                            </a>
+                        </li>
+                        <li>Carrera 19, esquina calle 26, Barquisimeto</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="Servicios.html">Servicios</a></li>
+                        <li><a href="Ubicacion.html">Ubicación</a></li>
+                        <li><a href="Contacto.html">Contacto y Soporte</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="Servicios.html">Toma de Tensión Gratuita</a></li>
+                        <li><a href="Servicios.html">Entrega a Domicilio</a></li>
+                        <li><a href="Servicios.html">Atención Personalizada</a></li>
+                        <li><a href="Servicios.html">Asesoramiento Farmacéutico</a></li>
+                        <li><a href="index.html">Pagos con Cashea</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Horario de Atención</h3>
+                    <ul>
+                        <li>Lunes a Sábado</li>
+                        <li><strong>7:00 AM a 7:00 PM</strong></li>
+                        <li>Domingos: Cerrado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <span>Contacto:</span>
+                <div class="footer-social-links">
+                    <a href="https://www.instagram.com/farmacialanuevaroma" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="images/instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com/@farmacialanuevaroma?_r=1&_t=ZS-9BjkRcAohUL" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <img src="images/tiktok.png" alt="TikTok">
+                    </a>
+                    <a href="https://wa.me/584127189834?text=Hola,%20quisiera%20solicitar%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <img src="images/whatsapp.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Farmacia La Nueva Roma C.A. Todos los derechos reservados.</p>
+                <p>Barquisimeto, Estado Lara •</p>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>
